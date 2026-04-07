@@ -1,0 +1,11 @@
+Flask
+Flask-Cors
+flasgger
+Flask-SQLAlchemy
+pytest
+pytest-flask
+black
+flake8
+Pillow
+pypdf
+regex

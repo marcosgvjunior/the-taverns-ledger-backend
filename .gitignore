@@ -1,0 +1,14 @@
+# Pasta para arquivos de upload (nosso "data lake" local)
+uploads/
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env*
+
+# Flask specific
+instance/

@@ -1,0 +1,17 @@
+# Define the services (containers) that make up your app.
+services:
+  # The name of our service.
+  backend:
+    # Build instructions for the service.
+    build:
+      # Use the Dockerfile in the current directory ('.') for build instructions.
+      context: .
+    # Port mapping: Map port 5000 on the host machine to port 5000 in the container.
+    # This lets you access the Flask app via http://localhost:5000.
+    ports:
+      - "5000:5000"
+    # Volume mapping: Sync the current directory on the host to /app in the container.
+    # This enables live-reloading. When you change code on your host machine,
+    # the changes are reflected inside the container, and Flask's reloader will restart.
+    volumes:
+      - .:/app

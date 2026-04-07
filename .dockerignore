@@ -1,0 +1,14 @@
+# Ignore Python virtual environment
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore testing artifacts
+.pytest_cache/
+.coverage
+
+# Ignore IDE-specific folders
+.vscode/
+.idea/
